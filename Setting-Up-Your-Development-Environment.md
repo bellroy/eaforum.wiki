@@ -9,27 +9,27 @@
 
 Before you begin, make sure you're developing on a case-sensitive filesystem. This is almost certainly the case for Linux users. People developing on OS X should make a case-sensitive disk image using Disk Utility and keep the checkout inside that image.
 
-Check out or fork-and-check-out the eaforum source. Check out the submodules (except config/cap-tasks, which is only relevant for production):
+Check out or fork-and-check-out the EA Forum source. Check out the submodules (except config/cap-tasks, which is only relevant for production):
 
     /path/to/lesswrong$ git submodule init
     /path/to/lesswrong$ git submodule deinit config/cap-tasks
     /path/to/lesswrong$ git submodule update
 
-The `Vagrantfile` is in the root of the repository. `cd` there and run `vagrant up`, then wait a little. You should now have a running VM, but there's still a couple of things left to do:
+The `Vagrantfile` is in the root of the repository. `cd` there and run `vagrant up`, then wait a little. You should now have a running VM, but there are still a couple of things left to do:
 
-Lesswrong likes to be served from a given domain. Make an entry in `/etc/hosts`:
+EA Forum likes to be served from a given domain. Make an entry in `/etc/hosts`:
 
-    127.0.0.1	lesswrong.local # Should this be eaforum.local????????????????????????
+    127.0.0.1	lesswrong.local
 
 Start the paster server:
 
-    /path/to/lesswrong$ vagrant ssh
+    /path/to/eaforum$ vagrant ssh
     vagrant@precise64:~$ cd /vagrant/r2
     vagrant@precise64:/vagrant/r2$ paster serve --reload development.ini
 
 ## Initial Configuration ##
 
-You can now point your browser to http://lesswrong.local:8080 (Should this be http://eaforum.local:8080??????????????????????) and get sensible-looking pages. An "admin" user has been created with a default password of "swordfish".
+You can now point your browser to http://lesswrong.local:8080 and get sensible-looking pages. An `admin` user has been created with a default password of `swordfish`.
 
 # Running Tests #
 
@@ -51,7 +51,5 @@ TrikeApps updates the site based on pull requests through GitHub.
 
 # Additional Resources #
 
-* [[Hacking-on-Less-Wrong]]
-* [[Contributing-to-Less-Wrong]]
 * You can see questions and answers with a Less Wrong developer here: http://lesswrong.com/lw/7x1/prize_for_the_best_introduction_to_the_lesswrong/ (note that the deadline has passed for the prize described in the post, though)
 
