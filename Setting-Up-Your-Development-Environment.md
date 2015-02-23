@@ -29,11 +29,11 @@ Start the paster server:
 
 ## Initial Configuration ##
 
-You can now point your browser to http://lesswrong.local:8080 and get sensible-looking pages. An `admin` user has been created with a default password of `swordfish`.
+You can now point your browser to http://lesswrong.local:8080 and get sensible-looking pages. If that address doesn't work, try http://lesswrong.local:3000. An `admin` user has been created with a default password of `swordfish`.
 
 # Running Tests #
 
-The various testing methods (unit tests, manual tests, selenium tests) are all specified in the [hacking page](https://github.com/tricycle/lesswrong/wiki/Hacking-on-Less-Wrong).
+The various testing methods (unit tests, manual tests, Selenium tests) are all specified in the [hacking page](https://github.com/tricycle/lesswrong/wiki/Hacking-on-Less-Wrong).
 
 # Contributing #
 
@@ -43,7 +43,7 @@ As you acquaint yourself with the EA Forum source, consider summarizing your ins
 
 ## Bugs ##
 
-Bugs/Issues are tracked nowhere.
+Bugs/Issues are tracked on [Trello](https://trello.com/b/R3lEAwXo/effective-altruism-forum).
 
 ## Code ##
 
@@ -51,5 +51,5 @@ TrikeApps updates the site based on pull requests through GitHub.
 
 # Additional Resources #
 
-* You can see questions and answers with a Less Wrong developer here: http://lesswrong.com/lw/7x1/prize_for_the_best_introduction_to_the_lesswrong/ (note that the deadline has passed for the prize described in the post, though)
+* You can see questions and answers with a Less Wrong developer [here](http://lesswrong.com/lw/7x1/prize_for_the_best_introduction_to_the_lesswrong/) (note that the deadline has passed for the prize described in the post).
 
