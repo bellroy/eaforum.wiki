@@ -1,3 +1,5 @@
+The most up to date version of this is at https://github.com/tog22/eaforum/wiki/Setting-Up-Your-Development-Environment
+
 # Getting Started #
 
 ## Install VirtualBox and Vagrant: ##
