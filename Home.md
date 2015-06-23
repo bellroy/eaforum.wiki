@@ -1,1 +1,1 @@
-Welcome to the eaforum wiki!
+Welcome to the eaforum wiki! Documentation is available on the fork for community contributions at https://github.com/tog22/eaforum/wiki
